@@ -1,0 +1,26 @@
+# Runtime data and locally produced work
+data/
+archives-projet/
+sauvegardes/
+artifacts/
+output/
+sources/
+tmp/
+node_modules/
+__pycache__/
+*.sqlite*
+*.db
+*.json
+!/package.json
+*.csv
+*.zip
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.heic
+*.log
+.env
+.env.*
+.DS_Store
