@@ -39,6 +39,6 @@ Pour inclure aussi les documents de travail et les PDF du projet d’origine, aj
 
 Les exports JSON disponibles dans les réglages restent pratiques pour exporter l’état du jardin, les photos du journal et les schémas. L’archive ZIP ajoute notamment le catalogue source, les illustrations des fiches, leurs crédits et les sauvegardes antérieures.
 
-## Publication proposée
+## Publication du code
 
-Créer un dépôt GitHub privé nommé `potager` à partir du dossier `code/` et pousser la branche `main`. Conserver les archives de données séparément. L’étape d’hébergement de l’application demande un emplacement persistant pour `POTAGER_DATA_DIR`, une sauvegarde indépendante et un accès réservé au jardin.
+Le dépôt GitHub public `ndeber/potager` est destiné au contenu de `code/`, sur la branche `main`. Les archives du jardin, les fiches et leurs illustrations sont conservées dans un espace privé. L’étape d’hébergement de l’application demande un emplacement persistant pour `POTAGER_DATA_DIR`, une sauvegarde indépendante et un accès réservé au jardin.
