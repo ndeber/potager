@@ -1,0 +1,14 @@
+{
+  "name": "potager-local",
+  "version": "1.8.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node run.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "description": "Planification et suivi personnel du potager, en local."
+}
